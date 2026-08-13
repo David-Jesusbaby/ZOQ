@@ -17,15 +17,15 @@ The world's greatest innovations often begin with a conversation.
 
 Zoq aims to become the digital meeting ground where:
 
-Developers find collaborators
+1. Developers find collaborators
 
-Startups discover talent
+2. Startups discover talent
 
-Companies connect with innovators
+3. Companies connect with innovators
 
-Creators showcase projects
+4. Creators showcase projects
 
-Tech communities grow together
+5. Tech communities grow together and many more...
 
 
 
