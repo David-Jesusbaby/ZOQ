@@ -233,7 +233,7 @@ zoq/
 
 Clone Repository
 
-git clone https://github.com/yourusername/zoq.git
+git clone https://github.com/David-Jesusbaby/zoq.git
 
 cd zoq
 
